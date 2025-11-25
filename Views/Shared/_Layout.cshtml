@@ -1,0 +1,76 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Virtual_Core_Web</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/style.css" asp-append-version="true" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-aFq/bzH65dt+w6FI2ooMVUpc+21e0SRygnTpmBvdBgSdnuTN7QbdgL+OapgHtvPp" crossorigin="anonymous">
+    <link rel="stylesheet" href="~/Virtual_Core_Web.styles.css" asp-append-version="true" />
+</head>
+<body>
+    <header>
+        <!--menu-->
+        <nav class="navbar navbar-expand-lg bg-custom p-3 " id="menu">
+            <div class="container-fluid">
+                <a class="navbar-brand" asp-area="" asp-controller="Home" asp-action="Index">
+                    <img src="~/images/icono-menu.png" width="314" height="88" class="d-inline-block align-top" alt="">
+                </a>
+                <!--boton-->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo01" aria-controls="navbarTogglerDemo01" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarTogglerDemo01">
+                    <div class="navbar-nav ms-auto mb-2 mb-lg-0 mr-auto">
+                        <a class="nav-item nav-link text-light" asp-area="" asp-controller="Home" asp-action="Index">Inicio</a>
+                        <a class="nav-item nav-link text-light" asp-area="" asp-controller="Home" asp-action="paginas">Páginas</a>
+                        <a class="nav-item nav-link text-light" asp-area="" asp-controller="Home" asp-action="opiniones">Opiniones</a>
+                        <a class="nav-item nav-link text-light" asp-area="" asp-controller="Home" asp-action="tutoriales">Tutoriales</a>
+                        <a class="nav-item nav-link text-light" asp-area="" asp-controller="Home" asp-action="contacto">Contacto</a>
+                        <a class="nav-item nav-link text-light" asp-area="" asp-controller="Home" asp-action="nosotros">Nosotros</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer class="border-top footer text-muted">
+        <div class="footer-container">
+          <div class="column-1">
+                <img src="~/images/icono-menu.png" width="210" height="59" class="d-inline-block align-top" alt="">
+            <div class="Copyright @(2023) VirtualAICore">Copyright @(2023) VirtualAICore</div>
+            <div class="social-media">Social media</div>
+            <h5></h5>
+                <img src="~/images/icono-sociales.png" width="119" height="39" class="d-inline-block align-top" alt="">
+          </div>
+          <div class="column-2">
+            <h1>Sobre nosotros</h1>
+            <div class="sobre-compania">Sobre compañia</div>
+            <div class="nuestras-soluciones">Nuestras soluciones</div>
+            <div class="nuestros-servicios">Nuestros servicios</div>
+            <div class="equipo-profesional">Equipo profesional</div>
+          </div>
+
+          <div class="column-3">
+            <h1>Dirección</h1>
+
+            <div class="km-4-cajica-zipaquira-universidad-militar">Km 4 Cajica-zipaquira, Universidad Militar</div>
+            <div class="+573115648791">
+            <div class="asistencia-virtualcore-com-co">asistencia@virtualcore.com.co</div>
+          </div>
+    </footer>
+    <script src="~/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

@@ -1,0 +1,41 @@
+﻿@{
+    ViewData["Title"] = "contacto";
+}
+
+<div class="container mt-5 text-white">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <h2 class="text-center mb-4">Formulario de Contacto</h2>
+          <form action="enviar.php" method="POST">
+            <div class="mb-3">
+              <label for="nombre" class="form-label">Nombre*</label>
+              <input type="text" class="form-control" id="nombre" name="nombre" >
+            </div>
+            <div class="mb-3">
+              <label for="apellido" class="form-label">Apellido*</label>
+              <input type="text" class="form-control" id="apellido" name="apellido" >
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">Email*</label>
+              <input type="text" class="form-control" id="email" name="email" >
+            </div>
+            <div class="mb-3">
+              <label for="telefono" class="form-label">Telefono*</label>
+              <input type="number" class="form-control" id="telefono" name="telefono">
+            </div>
+            <div class="mb-3">
+              <label for="mensaje" class="form-label">Mensaje*</label>
+              <textarea class="form-control" id="mensaje" name="mensaje" rows="4" ></textarea>
+            </div>
+            <div class="text-center">
+              <a style="color:white" class="btn btn-primary" role="button" onclick="enviar()" >enviar</a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+<script src="~/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="~/js/Contacto.js"></script>
+<script src="~/js/email.js"></script>
+<script src="~/verificarTamaño.js"></script>
+<script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>

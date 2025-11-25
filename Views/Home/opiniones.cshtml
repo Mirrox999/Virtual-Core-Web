@@ -1,0 +1,64 @@
+﻿@model List<Virtual_Core_Web.Models.Cliente>
+@{
+    ViewData["Title"] = "opiniones";
+}
+
+<div class="opiniones">
+    @foreach (Virtual_Core_Web.Models.Cliente oListItem in Model)
+    {
+        <div class="columna">
+            <div class="contenedor-opiniones">
+                <div class="parte-superior">
+                    <div class="perfil">
+                        <div class="perfil-img">
+                            <img src="~/images/perfil.png" alt="perfil">
+                        </div>
+                        <div class="usuario">
+                            <div class="nombre-usuario">
+                                <h3>@oListItem.Nombres @oListItem.Apellidos</h3>
+                            </div>
+                            <div class="puntuacion">
+                                <span class="star">&#9733;</span>
+                                <span class="star">&#9733;</span>
+                                <span class="star">&#9733;</span>
+                                <span class="star">&#9733;</span>
+                                <span class="star">&#9733;</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="comentario">
+                    <p> @oListItem.Comentario </p>
+                </div>
+            </div>
+        </div>
+    }
+    @using (Html.BeginForm("RegistrarCliente", "Home", FormMethod.Post))
+    {
+        <div>
+            <label for="ID">ID:</label>
+            <input type="text" name="ID" id="ID"/>
+        </div>
+        <div>
+            <label for="Nombres">Nombres:</label>
+            <input type="text" name="Nombres" id="Nombres" />
+        </div>
+        <div>
+            <label for="Apellidos">Apellidos:</label>
+            <input type="text" name="Apellidos" id="Apellidos" />
+        </div>
+        <div>
+            <label for="Comentario">Comentario:</label>
+            <input type="text" name="Comentario" id="Comentario" />
+        </div>
+        <div>
+            <label for="Calificacion">Calificacion:</label>
+            <input type="text" name="Calificacion" id="Calificacion" />
+        </div>
+        <div>
+            <input class="btn btn-primary" type="submit" value="Registrar Comentario" />
+        </div>
+    }
+</div>
+<script src="~/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="~/verificarTamaño.js"></script>
